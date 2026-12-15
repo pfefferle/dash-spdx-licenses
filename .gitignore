@@ -1,3 +1,5 @@
 cache
+SPDX_Licenses.docset
 SPDX_Licenses.tgz
-hts-nohup.out
+__pycache__
+.DS_Store
